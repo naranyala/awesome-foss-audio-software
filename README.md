@@ -10,6 +10,7 @@ Free as in freedom, not necessarily free of charge. This list focuses on softwar
 - [Synthesizers and Drum Machines](#synthesizers-and-drum-machines)
 - [Effects and Plugin Hosts](#effects-and-plugin-hosts)
 - [Audio Programming](#audio-programming)
+- [Development Frameworks](#development-frameworks)
 - [Analysis and Command-Line Tools](#analysis-and-command-line-tools)
 - [Playback and Music Libraries](#playback-and-music-libraries)
 - [Audio Infrastructure and Plugin Standards](#audio-infrastructure-and-plugin-standards)
@@ -51,6 +52,10 @@ Languages and environments for synthesis, effects, and algorithmic composition.
 - [Faust](https://github.com/grame-cncm/faust) - Functional DSP language and compiler for real-time synthesis, effects, and audio plugins. **Compiler: LGPL-2.1-or-later.** Architecture files and DSP libraries have separate terms relevant to generated applications.
 - [Pure Data](https://github.com/pure-data/pure-data) - Visual patching environment for real-time sound synthesis, signal processing, and interactive music. **Primarily BSD-3-Clause.** Some components have separate notices.
 - [SuperCollider](https://github.com/supercollider/supercollider) - Programming language, real-time synthesis servers, and IDE for sound processing and algorithmic music. **GPL-3.0 family.**
+
+## Development Frameworks
+
+- [JUCE](https://github.com/juce-framework/JUCE) - C++ framework for audio plugin and application development. Available under a commercial license; GPLv3 available for open‑source projects. **License: commercial / GPL‑3.**
 
 ## Analysis and Command-Line Tools
 
@@ -95,6 +100,12 @@ Building blocks for audio input/output, file handling, digital signal processing
 - Samples, presets, impulse responses, models, artwork, downloaded metadata, and third-party plugins may have different licenses from the software. Do not assume they inherit the application's license.
 - Build configuration matters. [FFmpeg's licensing page](https://www.ffmpeg.org/legal.html) explains LGPL/GPL combinations and why `--enable-nonfree` builds are not ordinarily redistributable. mpv and other multimedia projects also have configuration-dependent licensing.
 - Open-source licensing does not by itself resolve codec patents, trademarks, or distribution-platform requirements.
+
+## Additional Resources
+
+- [nodiscc/awesome-linuxaudio](https://github.com/nodiscc/awesome-linuxaudio) – Curated list of Linux audio resources, tools, and projects.
+- [kmatheussen/radium](https://github.com/kmatheussen/radium) – Open‑source MIDI sequencer and piano roll editor.
+- [zrythm/zrythm](https://github.com/zrythm/zrythm) – Multitrack DAW and session manager, GPL‑2+ family.
 
 ## Contributing
 
