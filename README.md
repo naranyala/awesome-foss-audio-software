@@ -40,6 +40,7 @@ Digital audio workstations (DAWs), editors, and sequencers.
 
 - [Carla](https://github.com/falkTX/Carla) - Audio plugin host with rack and patchbay routing, MIDI automation, and support for multiple plugin formats. **GPL-2.0-or-later.**
 - [Dragonfly Reverb](https://github.com/michaelwillis/dragonfly-reverb) - Reverb effects bundle for Linux, macOS, and Windows. **GPL-3.0 family.**
+- [Dubli](https://dubli.app/) - Real-time monophonic voice-to-MIDI audio processor for recording melodies from a microphone. **AGPL-3.0.** Alpha builds are available for Apple Silicon macOS and Windows x64, with a browser demo.
 - [Guitarix](https://github.com/brummer10/guitarix) - Guitar amplifier and effects processor with cabinet simulation and LV2 modules. **GPL-3.0-or-later overall.**
 - [LSP Plugins](https://github.com/lsp-plugins/lsp-plugins) - Studio effects and signal-processing plugins, including dynamics, equalization, and metering. **LGPL-3.0 family.**
 - [Rakarrack-plus](https://github.com/Stazed/rakarrack-plus) - Guitar-oriented multi-effects rack and LV2 effects extending Rakarrack and its plugin ports. **GPL-2.0 family.**
