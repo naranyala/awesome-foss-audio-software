@@ -31,6 +31,7 @@ Digital audio workstations (DAWs), editors, and sequencers.
 
 ## Synthesizers and Drum Machines
 
+- [air](https://github.com/Planetary-Records/air-synth) - Windows VST3 rack synthesizer with effects, drum sampling, and editable MIDI patterns. **AGPL-3.0.** Early alpha; optional GPT features require a compatible paid subscription.
 - [Helm](https://github.com/mtytel/helm) - Polyphonic synthesizer with visual modulation, step sequencing, and effects, available standalone or as a plugin. **GPL-3.0 family.**
 - [Hydrogen](https://github.com/hydrogen-music/hydrogen) - Pattern-based drum machine with sample-based instruments and detailed note controls. **GPL-2.0-or-later.**
 - [Surge XT](https://github.com/surge-synthesizer/surge) - Hybrid synthesizer with multiple synthesis methods, extensive modulation, and effects. **GPL-3.0 family.** See upstream restrictions before distributing legacy VST2 builds.
